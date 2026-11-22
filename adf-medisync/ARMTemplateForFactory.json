@@ -1289,7 +1289,8 @@
 							"referenceName": "LS_AzureKeyVault",
 							"type": "LinkedServiceReference"
 						},
-						"secretName": "adb-token"
+						"secretName": "adb-newtoken",
+						"secretVersion": "5195308f3b0541199d90ef59a89d3b47"
 					},
 					"existingClusterId": "[parameters('LS_AzureDatabricks_properties_typeProperties_existingClusterId')]"
 				}
